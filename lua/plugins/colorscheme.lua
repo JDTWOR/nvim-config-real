@@ -8,6 +8,6 @@ return {
   },
   {
     "LazyVim/LazyVim",
-    opts = { colorscheme = "kitty_transparent" },
+    opts = { colorscheme = "kitty_dracula" },
   },
 }

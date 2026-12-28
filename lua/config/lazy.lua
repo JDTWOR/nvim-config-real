@@ -31,7 +31,7 @@ require("lazy").setup({
     -- version = "*", -- try installing the latest stable version for plugins that support semver
   },
   dev = { path = "~/Documents/Personal", fallback = true },
-  install = { colorscheme = { "kitty_transparent", "habamax" } },
+  install = { colorscheme = { "kitty_dracula", "habamax" } },
   checker = {
     enabled = true, -- check for plugin updates periodically
     notify = false, -- notify on update
