@@ -196,26 +196,4 @@ return {
       },
     },
   },
-
-  config = function(_, opts)
-    require("render-markdown").setup(opts)
-
-    vim.api.nvim_set_hl(0, "RenderMarkdownCode", {
-      bg = "#1e1e2e",
-    })
-
-    vim.api.nvim_set_hl(0, "RenderMarkdownCodeInline", {
-      bg = "#313244",
-    })
-
-    vim.api.nvim_set_hl(0, "RenderMarkdownH1Bg", {
-      bg = "#1e1e2e",
-      bold = true,
-    })
-
-    vim.api.nvim_set_hl(0, "RenderMarkdownH2Bg", {
-      bg = "#181825",
-      bold = true,
-    })
-  end,
 }

@@ -12,4 +12,6 @@ vim.lsp.config("blood", {
   root_markers = { "workspace.blood", "package.blood", ".git" },
 })
 
-vim.lsp.enable("blood")
+if vim.fn.executable("blood") == 1 then
+  vim.lsp.enable("blood")
+end

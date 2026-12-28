@@ -32,10 +32,5 @@ return {
         },
       },
     })
-    vim.api.nvim_set_hl(0, "EndpointGET", { fg = "#5af78e", bold = true })
-    vim.api.nvim_set_hl(0, "EndpointPOST", { fg = "#57c7ff", bold = true })
-    vim.api.nvim_set_hl(0, "EndpointPUT", { fg = "#ff6ac1", bold = true })
-    vim.api.nvim_set_hl(0, "EndpointDELETE", { fg = "#ff5c57", bold = true })
-    vim.api.nvim_set_hl(0, "EndpointPATCH", { fg = "#f3f99d", bold = true })
   end,
 }

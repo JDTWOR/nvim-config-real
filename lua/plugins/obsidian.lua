@@ -44,9 +44,9 @@ return {
   },
 
   keys = {
-    { "<leader>on", "<cmd>ObsidianNew<cr>", desc = "New note" },
-    { "<leader>ot", "<cmd>ObsidianToday<cr>", desc = "Today's note" },
-    { "<leader>of", "<cmd>ObsidianQuickSwitch<cr>", desc = "Find note" },
-    { "<leader>os", "<cmd>ObsidianSearch<cr>", desc = "Search text" },
+    { "<leader>on", "<cmd>Obsidian new<cr>", desc = "New note" },
+    { "<leader>ot", "<cmd>Obsidian today<cr>", desc = "Today's note" },
+    { "<leader>of", "<cmd>Obsidian quick_switch<cr>", desc = "Find note" },
+    { "<leader>os", "<cmd>Obsidian search<cr>", desc = "Search text" },
   },
 }
