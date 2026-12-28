@@ -48,7 +48,7 @@
   "render-markdown.nvim": { "branch": "main", "commit": "980585a14875971b375d7736e1ac35152834fce0" },
   "rust-100.nvim": { "branch": "main", "commit": "5ab48fc8c6f7c673e27a0f09d49a262df737db62" },
   "rustaceanvim": { "branch": "main", "commit": "df10b902a13c4dc4283370c8b1f894dee52c4c7f" },
-  "rutas.nvim": { "branch": "main", "commit": "6046d641b65385bc8c3f125124df0a0ebe6e90db" },
+  "rutas.nvim": { "branch": "main", "commit": "539841002dad74889f9b69f98b47bc05385ecba0" },
   "snacks.nvim": { "branch": "main", "commit": "f0b53692ffae53647b2cfd2627e8d9254994fa04" },
   "syntaxpresso.nvim": { "branch": "main", "commit": "9214b8f0a010a0ea9cfb1b6a6e96dcd60915814b" },
   "todo-comments.nvim": { "branch": "main", "commit": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668" },
