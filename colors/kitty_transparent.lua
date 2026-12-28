@@ -118,8 +118,8 @@ hl("PmenuExtraSel", { link = "PmenuSel" })
 
 hl("WildMenu", { link = "PmenuSel" })
 
-hl("NormalFloat", { fg = c.fg, bg = "#1a1c26", ctermfg = c.t.fg, ctermbg = 234 })
-hl("FloatBorder", { fg = c.teal, bg = "#1a1c26", ctermfg = c.t.teal, ctermbg = 234 })
+hl("NormalFloat", { fg = c.fg, bg = none, ctermfg = c.t.fg, ctermbg = none })
+hl("FloatBorder", { fg = c.teal, bg = none, ctermfg = c.t.teal, ctermbg = none })
 hl("FloatTitle", { fg = c.cyan, bold = true, ctermfg = c.t.cyan, ctermbg = none })
 
 hl("MsgArea", { link = "Normal" })

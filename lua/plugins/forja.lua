@@ -1,0 +1,30 @@
+return {
+  {
+    "JDTWOR/forja.nvim",
+    main = "forja",
+    cmd = {
+      "Forja",
+      "ForjaStart",
+      "ForjaTracks",
+      "ForjaLesson",
+      "ForjaNext",
+      "ForjaRun",
+      "ForjaTest",
+      "ForjaTrustLocal",
+      "ForjaCancel",
+      "ForjaHint",
+      "ForjaTutor",
+      "ForjaReview",
+      "ForjaPractice",
+      "ForjaExam",
+      "ForjaAbandon",
+      "ForjaProgress",
+      "ForjaHealth",
+      "ForjaExport",
+    },
+    opts = {
+      runner = { timeout_ms = 30000 },
+      keymaps = { enabled = false },
+    },
+  },
+}

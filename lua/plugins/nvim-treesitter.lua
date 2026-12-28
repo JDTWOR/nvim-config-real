@@ -6,6 +6,7 @@ return {
       "vim",
       "markdown",
       "markdown_inline",
+      "htmldjango",
       "java", -- 👈 ESTE ES EL QUE TE FALTA
     },
     highlight = {
