@@ -26,6 +26,6 @@ return {
   {
     "saghen/blink.cmp",
     optional = true,
-    opts = { sources = { per_filetype = { margen = links, margennota = links } } },
+    opts = { sources = { per_filetype = { margen = links, margennota = links, margendiagrama = {} } } },
   },
 }
