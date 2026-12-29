@@ -9,7 +9,7 @@ return {
     "JDTWOR/margen.nvim",
     dev = true, -- Usa ~/Documents/Personal/margen.nvim
     lazy = false,
-    opts = { vault = "~/Documents/Margen" },
+    opts = { vault = "~/Documents/Margen", history = true },
     keys = {
       { "<leader>mm", "<cmd>Margen notas<cr>", desc = "Hojas" },
       { "<leader>mn", "<cmd>Margen nueva<cr>", desc = "Hoja nueva" },
@@ -18,6 +18,8 @@ return {
       { "<leader>ms", "<cmd>Margen buscar<cr>", desc = "Buscar en las hojas" },
       { "<leader>ml", "<cmd>Margen enlaces<cr>", desc = "Quién enlaza aquí" },
       { "<leader>mr", "<cmd>Margen renombrar<cr>", desc = "Renombrar la hoja" },
+      { "<leader>mv", "<cmd>Margen historial<cr>", desc = "Versiones de la hoja" },
+      { "<leader>mp", "<cmd>Margen pdf<cr>", desc = "Hoja en PDF" },
       { "<leader>mf", "<cmd>Margen foco<cr>", desc = "Foco en el párrafo" },
     },
   },
